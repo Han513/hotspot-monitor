@@ -6,7 +6,7 @@
 
 ```bash
 # 1. Clone 這個 repo
-git clone https://github.com/henrywork886991/hotspot-monitor.git
+git clone https://github.com/Han513/hotspot-monitor.git
 
 # 2. 把 skill 文件放到 Claude Code 的 skills 目錄
 mkdir -p .claude/skills
